@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hi there 👋, I'm Janithu Alahakoon
 
-<!--
-**janithu-a/janithu-a** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 IT Undergraduate | Full-Stack Developer | MERN Stack Enthusiast  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 🎓 IT Undergraduate passionate about software development
+- 💡 Interested in Web Development, Full-Stack Development, and UI/UX
+- 🌱 Currently learning and improving MERN Stack skills
+- 🔥 Love building practical and user-friendly applications
+- 🤝 Team player with strong problem-solving skills
+- ⚡ Always exploring new technologies and modern development tools
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Languages
+- Java
+- JavaScript
+- HTML
+- CSS
+
+### 🚀 Frontend
+- React.js
+- Tailwind CSS
+- Bootstrap
+
+### ⚙️ Backend
+- Node.js
+- Express.js
+
+### 🗄️ Database
+- MongoDB
+- MySQL
+
+### 🧰 Tools & Platforms
+- Git & GitHub
+- VS Code
+- IntelliJ IDEA
+- Postman
+
+---
+
+## 📌 Current Focus
+
+- Full-Stack Web Development
+- MERN Stack Projects
+- Software Engineering Practices
+- UI/UX Improvements
+
+---
+
+## 📈 GitHub Stats
+
+```txt
+⭐ Turning ideas into real-world applications
+🚀 Learning. Building. Improving.
